@@ -1,0 +1,22 @@
+# Keep build contexts lean and cache-friendly
+.git
+.github
+.docs
+deployments
+dashboards
+configs
+
+# Env and local files
+.env
+.env.*
+*.local
+*.log
+
+# Build artifacts
+bin
+dist
+.tmp
+tmp
+
+# Docs and misc
+*.md

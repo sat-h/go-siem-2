@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS events (
+    id UUID PRIMARY KEY,
+    ts TIMESTAMPTZ NOT NULL,
+    "user" TEXT NOT NULL,
+    "action" TEXT NOT NULL,
+    status TEXT NOT NULL,
+    ip TEXT NOT NULL,
+    created_at TIMESTAMPTZ DEFAULT NOW()
+);
